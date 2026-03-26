@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Culinary Editorial | Школьная столовая</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "tertiary-fixed": "#ffd709",
+                "on-secondary-fixed-variant": "#00691a",
+                "primary-fixed-dim": "#e5821d",
+                "on-primary-fixed": "#180800",
+                "primary-fixed": "#f68f2b",
+                "on-secondary-fixed": "#00480f",
+                "background": "#f6f7f3",
+                "on-tertiary-fixed": "#453900",
+                "tertiary-dim": "#5e4e00",
+                "on-tertiary-fixed-variant": "#665500",
+                "tertiary-fixed-dim": "#efc900",
+                "on-primary": "#fff0e7",
+                "on-tertiary": "#fff2cd",
+                "on-primary-container": "#442100",
+                "secondary-container": "#91f78e",
+                "error": "#b02500",
+                "on-secondary": "#d1ffc8",
+                "surface-container": "#e7e9e5",
+                "surface-container-low": "#f0f1ee",
+                "surface-variant": "#dbddda",
+                "tertiary": "#6c5a00",
+                "on-error-container": "#520c00",
+                "surface-container-high": "#e1e3df",
+                "on-background": "#2d2f2d",
+                "secondary-fixed-dim": "#83e881",
+                "on-surface-variant": "#5a5c5a",
+                "surface-bright": "#f6f7f3",
+                "surface-dim": "#d3d5d1",
+                "surface": "#f6f7f3",
+                "inverse-surface": "#0c0f0d",
+                "tertiary-container": "#ffd709",
+                "secondary-dim": "#005d16",
+                "outline": "#767775",
+                "on-secondary-container": "#005e17",
+                "primary-dim": "#7b4000",
+                "error-dim": "#b92902",
+                "on-tertiary-container": "#5b4b00",
+                "inverse-on-surface": "#9c9d9b",
+                "primary": "#8c4a00",
+                "on-error": "#ffefec",
+                "inverse-primary": "#f68f2b",
+                "secondary-fixed": "#91f78e",
+                "surface-tint": "#8c4a00",
+                "surface-container-lowest": "#ffffff",
+                "error-container": "#f95630",
+                "on-primary-fixed-variant": "#512800",
+                "outline-variant": "#acadab",
+                "on-surface": "#2d2f2d",
+                "secondary": "#006b1b",
+                "primary-container": "#f68f2b",
+                "surface-container-highest": "#dbddda"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Be Vietnam Pro"],
+                "label": ["Plus Jakarta Sans"]
+              },
+              borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #f6f7f3; color: #2d2f2d; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .organic-shape { border-radius: 63% 37% 54% 46% / 45% 48% 52% 55%; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-[#f6f7f3]/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-900 font-headline tracking-tight">The Culinary Editorial</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-orange-800 font-bold border-b-2 border-orange-800 font-label py-1 transition-colors" href="#">Menu</a>
+<a class="text-stone-600 hover:text-orange-700 font-label py-1 transition-colors" href="#">Healthy Eating</a>
+<a class="text-stone-600 hover:text-orange-700 font-label py-1 transition-colors" href="#">Bakery Pre-order</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-32 font-body" placeholder="Поиск блюд..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-stone-600 cursor-pointer hover:text-primary transition-colors">shopping_basket</span>
+<span class="material-symbols-outlined text-stone-600 cursor-pointer hover:text-primary transition-colors">account_circle</span>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2 rounded-full font-bold text-sm shadow-sm hover:scale-95 transition-transform duration-200">Sign In</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 py-16 md:py-24 max-w-7xl mx-auto overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block bg-tertiary-container text-on-tertiary-container px-4 py-1 rounded-full font-label text-xs font-bold tracking-widest uppercase mb-6">СВЕЖО И ПОЛЕЗНО</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight mb-8">
+                        Вкусные и <span class="text-secondary">здоровые</span> обеды каждый день.
+                    </h1>
+<p class="text-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed font-body">
+                        Мы превращаем школьное питание в кулинарное путешествие. Фермерские продукты, сбалансированное меню и любовь в каждой тарелке.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:scale-105 transition-transform duration-300">Смотреть меню</button>
+<button class="border-b-2 border-primary text-primary px-4 py-4 font-bold text-lg hover:text-primary-dim transition-colors font-body">О нашей кухне</button>
+</div>
+</div>
+<div class="relative">
+<div class="organic-shape bg-secondary-container absolute -top-10 -right-10 w-full h-full -z-10 opacity-30"></div>
+<img alt="Healthy Meal" class="rounded-xl shadow-2xl w-full h-[500px] object-cover border-[12px] border-surface-container-lowest" data-alt="Top down view of a vibrant healthy lunch bowl with roasted vegetables, quinoa, and fresh greens on a light stone background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcl1P9fjN8heQBtQYxYF86aX08MUaJw3pKLSYwj9DPEnJnDpRmy8Erj3NPlxW0Dzl6SXn-57maitF99SuO22EIfufi2G1uQZ_dXde0xJxhBNLxD6Ux1JhtqiCma4MIxB38dp0DUg3j3YEiDrw2sGewuGWrRMxw4pcyzIHnZ4si2mSUKmb4Pwafvgsr29O14NIpaEyNLZqpWkYcRvjIzyCXVHqHlSktRbc21AV2kjmXnYjSQIkd4CfQ_bpUtvnCQzEUG3EhZI0UhfY"/>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-xl shadow-xl max-w-[240px]">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">Выбор недели</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Запеченная семга с диким рисом и спаржей.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Weekly Menu (Bento Style) -->
+<section class="bg-surface-container-low py-24 px-8 rounded-t-[4rem]">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline text-4xl font-bold text-on-surface mb-4 tracking-tight">Меню на неделю</h2>
+<p class="text-on-surface-variant font-body">Каждый день — новое открытие для ваших вкусовых рецепторов.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Monday -->
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300 flex flex-col justify-between h-full">
+<div>
+<span class="text-primary font-label font-bold text-xs uppercase tracking-widest mb-4 block">Понедельник</span>
+<img class="w-full h-32 object-cover rounded-lg mb-6 group-hover:scale-105 transition-transform duration-500" data-alt="Plate of classic spaghetti bolognese with fresh basil and parmesan cheese sprinkles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyRFbD9ilL5S4wtWkyOS_aOo8QvpvbK_I5osOfsXcEB0Q8qF3qzn6YipMfGUdsqgfsQw62au2Hm0KWS8DiK8UEhdYMgQXgQlWIJLECl_lVScnuzPnmWTarTluglY-E3PY-TgPvq1BqDmzgteECRGqznCsGF9GJ-qvyMhLHjExnNgXmaeDkr35aSEPuSTFBYjzqkp7gDGbX17BQYcfasNx6K4uQOriz1EC_KOeCtiEVh-A7Evv0EmPVTTeGupZI3vhfJAz5Tn-EvOk"/>
+<h3 class="font-headline font-bold text-xl mb-2">Spaghetti Bolognese</h3>
+<p class="text-sm text-on-surface-variant font-body mb-4">Классическая паста с мясным соусом и пармезаном.</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-on-surface">4.50€</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[10px] px-2 py-1 rounded-full font-bold">HEALTHY</span>
+</div>
+</div>
+<!-- Tuesday -->
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300 flex flex-col justify-between h-full">
+<div>
+<span class="text-primary font-label font-bold text-xs uppercase tracking-widest mb-4 block">Вторник</span>
+<img class="w-full h-32 object-cover rounded-lg mb-6 group-hover:scale-105 transition-transform duration-500" data-alt="Vibrant mediterranean salad with chickpeas, cucumbers, tomatoes and feta cheese" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYQK1XtZmcBlfWZvVfBmHeCZv0ArJGTM9JNTA1c2nhLJCsbuD_AJjGQyJn5OfO04avVugYx3L9ilFb_0JhOqieSvSs7tuZlm3sX2hXjii0dMLc9NMPmK1RFyvKMfyrGEBgySxapIlrnqvOY0Ev8cm6wKfnHv7V5HH5Fg0RA9tQDiurmUdmLWOQlJQ4mCZ3SS6E7732bSLtQj9qRN7UFFeUpILmjmHyzBEttB1s8oBekQZQqISlZ9UOoeDTtEl4my8dI6Qy1lZ4J6Q"/>
+<h3 class="font-headline font-bold text-xl mb-2">Greek Bowl</h3>
+<p class="text-sm text-on-surface-variant font-body mb-4">Свежий салат с нутом, фетой и оливковым маслом.</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-on-surface">3.80€</span>
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] px-2 py-1 rounded-full font-bold">VEGAN</span>
+</div>
+</div>
+<!-- Wednesday -->
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300 flex flex-col justify-between h-full">
+<div>
+<span class="text-primary font-label font-bold text-xs uppercase tracking-widest mb-4 block">Среда</span>
+<img class="w-full h-32 object-cover rounded-lg mb-6 group-hover:scale-105 transition-transform duration-500" data-alt="Juicy grilled chicken breast with roasted root vegetables and herbs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbmyKuwlpMCZ5tJCck-QH7oqb4u9I5cQBplhTPvfNzFYbJYYOiD34PwrPSol8Ylrb7zg3l0aAoryuVMABHgmIHsk2DQBJCqzrxJcEH87QKvlz7nw8kcFZsMedkEEZoMld8jGXpLdAXPRQbUklkl9wHBqNzEFImZBAkpdLD3-asDrFxBdYFqj1paqlMDtg1LESHbL9jOSeFnl9rTFeXhMd1HE7pMIlGZjaq3hWKeCTcpA-68wlm7WjaxMsUwQaOnOEL2SV0TWWrvL8"/>
+<h3 class="font-headline font-bold text-xl mb-2">Grilled Chicken</h3>
+<p class="text-sm text-on-surface-variant font-body mb-4">Куриная грудка гриль с овощами на пару.</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-on-surface">5.20€</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[10px] px-2 py-1 rounded-full font-bold">KETO</span>
+</div>
+</div>
+<!-- Thursday -->
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300 flex flex-col justify-between h-full">
+<div>
+<span class="text-primary font-label font-bold text-xs uppercase tracking-widest mb-4 block">Четверг</span>
+<img class="w-full h-32 object-cover rounded-lg mb-6 group-hover:scale-105 transition-transform duration-500" data-alt="Creamy pumpkin soup served in a ceramic bowl with toasted seeds and a swirl of cream" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9bv9WzfTTQrrxoiMxt5USXMjdnVHZ8ZDXyw_vVGfWj1GG7lFD1qOucQ56CaTYlxOhvOGNlMGstOaInz60gsg1X-yQWGdY3cjbfB6bg_slsnqa3ahx7c4-LeJrdBfD_F7LInqiEOsWJ0yw1kF5XP2b5E9FClDm1KFBW31d94q7qrYuS1AhTAMZklukokU6_lJFmiFLeYMk6aUwB8B9DvM0nOofgyTGBoOxyrZ5xs_jmUziN7J0W2wnfs-vKve2ByV-PEg2nZVkQYA"/>
+<h3 class="font-headline font-bold text-xl mb-2">Creamy Pumpkin</h3>
+<p class="text-sm text-on-surface-variant font-body mb-4">Тыквенный суп-пюре с кедровыми орешками.</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-on-surface">3.50€</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[10px] px-2 py-1 rounded-full font-bold">WINTER SP.</span>
+</div>
+</div>
+<!-- Friday -->
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300 flex flex-col justify-between h-full">
+<div>
+<span class="text-primary font-label font-bold text-xs uppercase tracking-widest mb-4 block">Пятница</span>
+<img class="w-full h-32 object-cover rounded-lg mb-6 group-hover:scale-105 transition-transform duration-500" data-alt="Gourmet fish and chips with golden battered cod and crispy potato wedges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgR8JHI6tzh5-tFqDbZu81NmMfGe4ieJ_KqRSDYSH-QMcIdUqLk1fUDM1jE2a_x6gRduIMniJ2Nqz2OrIEIZr4EUk-J_YFvY6p_81HnUcN73dHnEo_jGZl3-6pjGKHY6y93suGSqOFuMLBuYvy_2T9_eC2cfTULnLqykobjN-7OVMJj3KyZDnEpDEHIccSqSdzpZcqZt4nDfPY0UXCJ3r3eX7i_QXNjVeRbHUS5OqIIIZnw-BOxrvc-KK5HX3E4Y4CE_of8Ga67ac"/>
+<h3 class="font-headline font-bold text-xl mb-2">Fish &amp; Chips</h3>
+<p class="text-sm text-on-surface-variant font-body mb-4">Филе трески в хрустящей панировке с дольками картофеля.</p>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl text-on-surface">4.90€</span>
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] px-2 py-1 rounded-full font-bold">WEEKEND</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Nutrition Info Section -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="bg-secondary text-on-secondary rounded-[3rem] p-12 md:p-20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-on-secondary-fixed-variant/10 organic-shape -mr-20 -mt-10"></div>
+<div class="max-w-2xl relative z-10">
+<h2 class="font-headline text-4xl font-bold mb-8 leading-tight">Секрет успеха — в балансе</h2>
+<div class="grid gap-8">
+<div class="flex gap-6">
+<div class="w-12 h-12 shrink-0 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<h4 class="font-bold text-xl mb-2">Больше зелени</h4>
+<p class="opacity-80 font-body">Овощи — это клетчатка и витамины. Старайся, чтобы они занимали половину твоей тарелки.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 shrink-0 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<div>
+<h4 class="font-bold text-xl mb-2">Гидратация важна</h4>
+<p class="opacity-80 font-body">Пей воду вместо сладких газировок. Это поможет лучше концентрироваться на уроках.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 shrink-0 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h4 class="font-bold text-xl mb-2">Медленные углеводы</h4>
+<p class="opacity-80 font-body">Крупы и цельнозерновой хлеб дают энергию на весь день, а не только на один час.</p>
+</div>
+</div>
+</div>
+<button class="mt-12 bg-surface-container-lowest text-secondary px-8 py-4 rounded-full font-bold hover:bg-secondary-container transition-colors">Узнать больше о питании</button>
+</div>
+</div>
+</section>
+<!-- Bakery Pre-order Section -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col items-center mb-16 text-center">
+<span class="text-primary font-label font-bold text-xs uppercase tracking-widest mb-4">СВЕЖАЯ ВЫПЕЧКА</span>
+<h2 class="font-headline text-4xl font-bold text-on-surface tracking-tight">Предзаказ выпечки</h2>
+<p class="text-on-surface-variant font-body mt-4 max-w-xl">Успей забрать свой любимый круассан до того, как его купит кто-то другой!</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4 h-64">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Golden buttery flaky croissants piled in a wicker basket with soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB35wINRF_0KSLPSfxBqQpDqTP0prcE5ry77xOvFb99xTpHKMusgK5erimW67kM5G5qzkhhEw__MKLckx06e3kGlPNYB-UZyETghg-I4PVqwDahiEPvtqtfR67G0KbiIze6iHgS2NEgRT2qBxYigZFs5kOpwmR6IVNTfVyZ6duixmr0EMMHGD45JSd_Ix-LjFdDhgvm-a5-Nqq3Eio_8Ph5AlC7P2VuT7DLVHM7nFqpqM4zt5sQYBbJ8dkqCO15b_IVLU7s3TZMM-U"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all"></div>
+<button class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur text-primary font-bold py-3 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Pre-order</button>
+</div>
+<div class="flex justify-between items-center px-2">
+<h4 class="font-bold text-lg">Круассан классический</h4>
+<span class="text-primary font-bold">1.50€</span>
+</div>
+</div>
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4 h-64">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Cinnamon rolls with white icing glaze on a rustic wooden board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm4UO_8KvIucRAVNJsT8iGRsPmWbdb7gwvvfl1ABzJTy4biYw5ygzhZsU5PLJD84hQbw-YDAL6qXbyZ-59cfq7eaHO2Wffjoa5fOBiy9AgTSEb41YWXNLi-hhpNQerOLqhGUIGNLHMMF0MDmkKzih7zqNNS2md3FEvHlQ34RH-Czg7t7OiWBLd_kl1xffa7oVtjNFSQvf_Extx3D6GXNTbl1HAk0uPiFoMtB_nHOwe8I6LEmHmudqXYHjNZRJbySiu7qADsiZfk_A"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all"></div>
+<button class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur text-primary font-bold py-3 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Pre-order</button>
+</div>
+<div class="flex justify-between items-center px-2">
+<h4 class="font-bold text-lg">Улитка с корицей</h4>
+<span class="text-primary font-bold">1.80€</span>
+</div>
+</div>
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4 h-64">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of chocolate chunk cookies with melting chocolate and sea salt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpPtQw-eKg_IXwTG9ROBcV7YvZxhW7okYDOvgGdInvfZ-lzDPklxSx1jPa3ts6mT2CfLG-NK0JWB24-GmF5DkXCzXbJbbc-l8V2qwwcedZl9GCep-UPMvF6QFJgOs1hPKhjpisloIEI0qfTuirsy3y5b-JisTNOEW2onM1dDLy1e-lFK3f7vpn4CqW2JqGqD3tL2UlraCk4OtkDqZw73Vh2pdBU4GB4F3L4PGtzPqj6vD65W1G9wDu0XvzYnbFJJNG5Xl4FEr6_Qw"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all"></div>
+<button class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur text-primary font-bold py-3 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Pre-order</button>
+</div>
+<div class="flex justify-between items-center px-2">
+<h4 class="font-bold text-lg">Кукис с шоколадом</h4>
+<span class="text-primary font-bold">2.00€</span>
+</div>
+</div>
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4 h-64">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Freshly baked berry muffin with golden crust and sparkling sugar on top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDCOoFi5h8MuzuxgdnwGrYpC1X7PXPWKx9eLo8jmmJ1Dv5o-J0AqeXNecRezah1dASqV2SDyCHxf3eDc7UhG-NM3i04iPcyHI5bIvHDDnS7dXvo_9eGMxZYTeqnaQ0SUepBXNtI7EWG3ftUaN-XGWsk8N8cmh-GsGV_Cn3nQMOqMGuysQOzv2qEh0WVceV-Rfr3tyRaxI6B5yGp5uTgSGPjat_GzcO6-yhK1r-ZSDkKN91yejfGl3Ccvi0k1MSsnl1L65BGnC32IY"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all"></div>
+<button class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur text-primary font-bold py-3 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Pre-order</button>
+</div>
+<div class="flex justify-between items-center px-2">
+<h4 class="font-bold text-lg">Маффин с черникой</h4>
+<span class="text-primary font-bold">1.70€</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Schedule/Info Section -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-12 bg-surface-container-low rounded-xl p-12 items-center">
+<div>
+<h2 class="font-headline text-3xl font-bold mb-6">График работы</h2>
+<ul class="space-y-4 font-body text-lg">
+<li class="flex justify-between border-b border-outline-variant pb-2">
+<span>Пн — Пт</span>
+<span class="font-bold">08:00 – 16:30</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant pb-2">
+<span>Сб — Вс</span>
+<span class="text-error font-bold">Выходной</span>
+</li>
+<li class="flex justify-between pb-2">
+<span>Завтраки</span>
+<span class="font-bold text-secondary">08:30 – 10:00</span>
+</li>
+<li class="flex justify-between pb-2">
+<span>Обеды</span>
+<span class="font-bold text-primary">12:30 – 14:30</span>
+</li>
+</ul>
+</div>
+<div class="relative h-64 md:h-full min-h-[300px] rounded-xl overflow-hidden shadow-inner">
+<div class="absolute inset-0 bg-stone-300 flex items-center justify-center">
+<!-- Mock Map with data-location -->
+<img class="w-full h-full object-cover grayscale opacity-50" data-alt="Simplified abstract minimalist city map with warm tone markers" data-location="Moscow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClChLU7BcUCWFczSr9zk951jlaiD6MykDNEszkQsbsc7IYHQFdYkZCNVTpo4I_dTf4wXwbv03JTWM9ToKFSy7dne7_vKkvQUAlhowqv3-_sm3vMQkG0TQwu9fyX8t-FGioZuUTpJcGPTqdQpT2S-7juYUlkLxw1tA5YgT4F5GV4QiO20LhYcCxnldJk8mu0Btmf04cpY1JCOAt-l7zgvnEH3M9TQ0O5EuUbSzVJYvNSiR7FtJrHfNmcsRElVuN00QPraB5SdWcBRc"/>
+<div class="absolute bg-white p-4 rounded-lg shadow-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-bold font-body">Корпус А, 1 этаж</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full rounded-t-[3rem] mt-16 bg-[#f0f1ee] py-16 px-12">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<div class="text-lg font-black text-stone-800 font-headline">The Culinary Editorial</div>
+<p class="text-stone-500 font-body text-sm max-w-xs text-center md:text-left">Вдохновляем на здоровый образ жизни через качественную еду.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 hover:text-green-700 transition-all font-body text-sm" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-green-700 transition-all font-body text-sm" href="#">Contact Nutritionist</a>
+<a class="text-stone-500 hover:text-green-700 transition-all font-body text-sm" href="#">School Portal</a>
+<a class="text-stone-500 hover:text-green-700 transition-all font-body text-sm" href="#">Sustainability Report</a>
+</div>
+<div class="flex gap-4">
+<span class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-stone-600 hover:bg-primary hover:text-white transition-colors cursor-pointer material-symbols-outlined">alternate_email</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-stone-600 hover:bg-primary hover:text-white transition-colors cursor-pointer material-symbols-outlined">public</span>
+</div>
+</div>
+<div class="max-w-7xl mx-auto border-t border-outline-variant mt-12 pt-8 text-center text-stone-400 font-body text-xs">
+            © 2024 The Digital Garden Table. All rights reserved.
+        </div>
+</footer>
+</body></html>
